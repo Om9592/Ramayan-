@@ -1,0 +1,1 @@
+# Editable DCC sources are exported to assets/ before Godot imports them.

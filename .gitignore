@@ -1,0 +1,40 @@
+# Godot generated cache and local metadata
+.godot/
+.mono/
+mono/
+*.tmp
+
+# Local exports and generated Android build files
+/builds/*
+!/builds/.gdignore
+!/builds/.gitkeep
+/android/build/
+/android/.gradle/
+/android/local.properties
+
+# Export configuration can contain local paths or signing material
+/export_presets.cfg
+/export_credentials.cfg
+*.keystore
+*.jks
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# DCC autosaves and backups
+*.blend1
+*.blend2
+*.kra~
+
+# Logs
+*.log
